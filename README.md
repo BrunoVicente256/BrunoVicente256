@@ -11,6 +11,7 @@ Gosto de aprender fazendo: perceber como cada parte de um sistema se liga às ou
 O meu objetivo é continuar a crescer como engenheiro de dados e de IA e construir uma base sólida para uma carreira nesta área.
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-vicente-b35563362)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ldgv7757@gmail.com)
 
 ---
 
@@ -63,4 +64,3 @@ O meu objetivo é continuar a crescer como engenheiro de dados e de IA e constru
 Redes neuronais e aprendizagem profunda, processamento de linguagem natural, interpretabilidade e causalidade (SHAP) e processamento de dados audiovisuais, em paralelo com projetos práticos com LLMs.
 
 *Sempre a aprender, a construir e a melhorar.*
-
