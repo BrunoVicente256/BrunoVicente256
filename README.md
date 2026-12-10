@@ -2,7 +2,7 @@
 
 ## 🧑‍💻 Sobre mim
 
-Sou estudante de **Inteligência Artificial e Ciência de Dados** na **Universidade da Beira Interior (UBI)**, em Portugal, a frequentar o 3.º ano.
+Sou estudante de **Inteligência Artificial e Ciência de Dados** na **Universidade da Beira Interior (UBI)**, em Portugal, no 3.º ano.
 
 Trabalho sobretudo com **análise de dados, machine learning e modelos de linguagem**. Ao longo do curso desenvolvi projetos que vão da análise estatística e da modelação de séries temporais à construção de sistemas com LLMs, visão computacional e recuperação aumentada por geração (RAG).
 
