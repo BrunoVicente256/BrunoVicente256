@@ -6,7 +6,7 @@ Sou estudante de **Inteligência Artificial e Ciência de Dados** na **Universid
 
 Trabalho sobretudo com **análise de dados, machine learning e modelos de linguagem**. Ao longo do curso desenvolvi projetos que vão da análise estatística e da modelação de séries temporais à construção de sistemas com LLMs, visão computacional e recuperação aumentada por geração (RAG).
 
-Gosto de aprender fazendo: perceber como cada parte de um sistema se liga às outras, do dado em bruto ao resultado final, e validar o que construo com métricas em vez de intuições.
+Gosto de aprender ao perceber como cada parte de um sistema se liga às outras, do dado em bruto ao resultado final, e validar o que construo com métricas em vez de intuições.
 
 O meu objetivo é continuar a crescer como engenheiro de dados e de IA e construir uma base sólida para uma carreira nesta área.
 
