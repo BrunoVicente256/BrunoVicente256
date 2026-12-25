@@ -1,66 +1,95 @@
-# 👋 Olá, sou o Bruno Vicente
+<img src="assets/hero.svg" width="100%" alt="Bruno Vicente. From raw data to working AI. Python, C++, SQL, Prolog and HTML.">
 
-## 🧑‍💻 Sobre mim
+<a href="https://www.linkedin.com/in/bruno-vicente-b35563362"><img src="assets/b_linkedin.svg" height="34" alt="LinkedIn"></a>
+<a href="mailto:ldgv7757@gmail.com"><img src="assets/b_email.svg" height="34" alt="Email"></a>
 
-Sou estudante de **Inteligência Artificial e Ciência de Dados** na **Universidade da Beira Interior (UBI)**, em Portugal, no 3.º ano.
+<br>
 
-Trabalho sobretudo com **análise de dados, machine learning e modelos de linguagem**. Ao longo do curso desenvolvi projetos que vão da análise estatística e da modelação de séries temporais à construção de sistemas com LLMs, visão computacional e recuperação aumentada por geração (RAG).
+<img src="assets/t_about.svg" width="347" alt="About me">
 
-Gosto de aprender ao perceber como cada parte de um sistema se liga às outras, do dado em bruto ao resultado final, e validar o que construo com métricas em vez de intuições.
+I'm a third-year **Artificial Intelligence and Data Science** student at **Universidade da Beira Interior**, in Portugal. I like understanding how each part of a system connects to the others, from raw data to the final result, and I check what I build with metrics instead of intuition.
 
-O meu objetivo é continuar a crescer como engenheiro de dados e de IA e construir uma base sólida para uma carreira nesta área.
+My goal is to grow as a data and AI engineer.
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-vicente-b35563362)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ldgv7757@gmail.com)
+<br>
 
----
+<img src="assets/t_areas.svg" width="423" alt="What I do">
 
-## 🚀 Projetos em destaque
+<img src="assets/a_ml.svg" width="270" alt="Machine learning: forecasting next-day electricity use">
+<img src="assets/a_dl.svg" width="270" alt="Deep learning: agents that learn to drive on their own">
+<img src="assets/a_cv.svg" width="270" alt="Computer vision: inspecting store shelves from photos">
+<img src="assets/a_llm.svg" width="270" alt="LLMs and RAG: local models that can't make up facts">
+<img src="assets/a_da.svg" width="270" alt="Data analysis: from the raw file to the dashboard">
+<img src="assets/a_xai.svg" width="270" alt="Explainable AI: SHAP, LIME and Grad-CAM to open the black box">
 
-| Projeto | O que faz | Tecnologias |
-|:---|:---|:---|
-| [LusoEnergia](https://github.com/BrunoVicente256/Lusoenergia) | Análise e monitorização em fluxo do consumo elétrico de uma habitação: deteção de alarmes, seleção de variáveis, previsão e dashboard interativo. | Python · pandas · scikit-learn · statsmodels · Streamlit · Plotly |
-| [Retail Vision Intelligence System](https://github.com/BrunoVicente256/Retail-Vision-Intelligence-System) | Inspeção de prateleiras de retalho com um modelo multimodal, memória semântica (RAG) e regras escritas em linguagem natural. Compara três estratégias de prompt com métricas de avaliação. | Python · Gemini API · ChromaDB · sentence-transformers |
-| [From Raw Detections to Real Intelligence](https://github.com/BrunoVicente256/From-Raw-Detections-to-Real-Intelligence) | Reconstrói jornadas de clientes a partir de 250 mil deteções de sensores e gera métricas e relatórios semanais com LLMs locais. | Python · pandas · networkx · matplotlib · Ollama |
+<br>
 
----
+<img src="assets/t_race.svg" width="543" alt="Featured project">
 
-## 🛠️ Stack técnica
+<a href="https://github.com/rafaelantunes04/Autonomous-Driving-With-Machine-Learning"><img src="assets/race.svg" width="100%" alt="Animated race in Monaco using real results: the fine-tuned SAC laps in 106.7 seconds and SAC in 123.3. PPO-LSTM crashes at 40% of the lap and PPO at 37%."></a>
 
-### Linguagens
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prolog](https://img.shields.io/badge/PROLOG-74283C?style=for-the-badge)
+We trained agents on random tracks, then put them on Monaco. The animation uses the times and crash points of a real evaluation run, with each car moving at its average speed.
 
-### Dados e machine learning
-![pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![statsmodels](https://img.shields.io/badge/STATSMODELS-4B8BBE?style=for-the-badge)
-![Matplotlib](https://img.shields.io/badge/MATPLOTLIB-11557C?style=for-the-badge)
-![Plotly](https://img.shields.io/badge/PLOTLY-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+**[See the autonomous driving project](https://github.com/rafaelantunes04/Autonomous-Driving-With-Machine-Learning)**, built with Godot, PyTorch and Stable-Baselines3 by Rafael Antunes, Lucas Galveias, Gabriel Souza and me.
 
-### LLMs e IA aplicada
-![Gemini](https://img.shields.io/badge/GEMINI_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/CHROMADB-FF6446?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-2E7D32?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/PROMPT_ENGINEERING-555555?style=for-the-badge)
+<br>
 
-### Apps e ferramentas
-![Streamlit](https://img.shields.io/badge/STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/FLASK-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Jupyter](https://img.shields.io/badge/JUPYTER-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="assets/t_projects.svg" width="348" alt="Projects">
 
----
+<a href="https://github.com/BrunoVicente256/llm-interrogation-game"><img src="assets/p_game.svg" width="410" alt="LLM Interrogation Game: question three suspects in Portuguese, powered by a local LLM. 0 real information leaks in the final runs."></a>
+<a href="https://github.com/BrunoVicente256/Lusoenergia"><img src="assets/p_luso.svg" width="410" alt="LusoEnergia, team project: 787,680 minutes of household electricity data, with forecasting, alarms and a dashboard."></a>
+<a href="https://github.com/BrunoVicente256/Retail-Vision-Intelligence-System"><img src="assets/p_retail.svg" width="410" alt="Retail Vision: shelf inspection with a multimodal model and RAG. Issue detection went from 17.5% to 40% by changing the prompt."></a>
+<a href="https://github.com/BrunoVicente256/From-Raw-Detections-to-Real-Intelligence"><img src="assets/p_raw.svg" width="410" alt="From Raw Detections: customer journeys rebuilt from 250,015 sensor events."></a>
 
-## 🌱 A aprofundar
+<br>
 
-Redes neuronais e aprendizagem profunda, processamento de linguagem natural, interpretabilidade e causalidade (SHAP) e processamento de dados audiovisuais, em paralelo com projetos práticos com LLMs.
+<img src="assets/t_question.svg" width="442" alt="Question me">
 
-*Sempre a aprender, a construir e a melhorar.*
+In my game, suspects can only answer with facts. The same rule applies here. Pick a question.
+
+<details>
+<summary><b>What went wrong?</b></summary>
+<br>
+
+Quite a lot, and it's all in the READMEs:
+
+- The PPO agents got stuck on level 2 of training and never finished Monaco.
+- In the game, Qwen3 gets 98.8% on the question set I used to tune it, but only 52.8% on the one I wrote after the code was done. The second number is the honest one.
+- The best Retail Vision prompt still misses 60% of the issues.
+
+</details>
+
+<details>
+<summary><b>Why don't you let the LLM answer on its own?</b></summary>
+<br>
+
+In the first version of the game I did, and I couldn't guarantee that the answers matched the case. Now the model only classifies the question, and Python builds the answer from a catalogue I wrote by hand.
+
+</details>
+
+<details>
+<summary><b>What tools do you work with?</b></summary>
+<br>
+
+- **Data:** pandas, NumPy, scikit-learn, statsmodels, Matplotlib, Plotly
+- **Deep learning:** PyTorch, Stable-Baselines3
+- **LLMs:** Ollama, Gemini API, ChromaDB, RAG
+- **Apps:** Streamlit, Flask, Jupyter, Git
+
+</details>
+
+<details>
+<summary><b>What are you studying now?</b></summary>
+<br>
+
+Neural networks and deep learning, natural language processing, interpretability and causality, and audiovisual data processing.
+
+</details>
+
+<details>
+<summary><b>Where are you heading?</b></summary>
+<br>
+
+I want to grow as a data and AI engineer. If you're working on something similar, [send me a message](https://www.linkedin.com/in/bruno-vicente-b35563362).
+
+</details>
