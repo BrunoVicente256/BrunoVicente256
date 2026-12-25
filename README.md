@@ -1,6 +1,6 @@
 <img src="assets/hero.svg" width="100%" alt="Bruno Vicente. From raw data to working AI. Animation of raw data points turning into linear and logistic regression, clusters, a decision tree, a neural network, a convolutional network, a recurrent network, an autoencoder and transformer attention. Python, C++, SQL, Prolog and HTML.">
 
-<a href="https://www.linkedin.com/in/bruno-vicente-b35563362"><img src="assets/b_linkedin.svg" height="34" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/brunovicente256"><img src="assets/b_linkedin.svg" height="34" alt="LinkedIn"></a>
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ldgv7757@gmail.com"><img src="assets/b_gmail.svg" height="34" alt="Email me with Gmail"></a>
 <a href="https://outlook.live.com/mail/0/deeplink/compose?to=ldgv7757@gmail.com"><img src="assets/b_outlook.svg" height="34" alt="Email me with Outlook or Hotmail"></a>
 
