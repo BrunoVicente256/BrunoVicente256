@@ -18,17 +18,6 @@ My goal is to grow as a data and AI engineer. If you're working on something sim
 
 <br>
 
-<img src="assets/t_areas.svg" width="141" alt="What I do">
-
-<a href="https://github.com/BrunoVicente256/Lusoenergia"><img src="assets/a_ml.svg" width="277" alt="Machine learning: forecasting next-day electricity use with scikit-learn"></a>
-<a href="https://github.com/rafaelantunes04/Autonomous-Driving-With-Machine-Learning"><img src="assets/a_dl.svg" width="277" alt="Deep learning: agents that learn to drive on their own, with PyTorch and Stable-Baselines3"></a>
-<a href="https://github.com/BrunoVicente256/Retail-Vision-Intelligence-System"><img src="assets/a_cv.svg" width="277" alt="Computer vision: inspecting store shelves from photos with Gemini and ChromaDB"></a>
-<a href="https://github.com/BrunoVicente256/llm-interrogation-game"><img src="assets/a_llm.svg" width="277" alt="LLMs and RAG: local models that can't make up facts, with Qwen3 and Ollama"></a>
-<a href="https://github.com/BrunoVicente256/From-Raw-Detections-to-Real-Intelligence"><img src="assets/a_da.svg" width="277" alt="Data analysis: rebuilding customer paths from sensor data with pandas and networkx"></a>
-<img src="assets/a_xai.svg" width="277" alt="Explainable AI: seeing why a model made its prediction, with SHAP, LIME and Grad-CAM">
-
-<br>
-
 <img src="assets/t_race.svg" width="240" alt="Featured project">
 
 <a href="https://github.com/rafaelantunes04/Autonomous-Driving-With-Machine-Learning"><img src="assets/race.svg" width="100%" alt="Animated race in Monaco using real results: the fine-tuned SAC laps in 106.7 seconds and SAC in 123.3. PPO-LSTM crashes at 40% of the lap and PPO at 37%."></a>
@@ -48,12 +37,14 @@ We trained agents on random tracks, then put them on Monaco. The animation uses 
 
 <br>
 
-<img src="assets/t_tools.svg" width="80" alt="Tools">
+<img src="assets/t_areas.svg" width="141" alt="What I do">
 
-<a href="https://github.com/BrunoVicente256?tab=repositories"><img src="assets/s_data.svg" width="418" alt="Data: pandas, NumPy, scikit-learn, statsmodels, Matplotlib, Plotly"></a>
-<a href="https://github.com/BrunoVicente256?tab=repositories"><img src="assets/s_dl.svg" width="418" alt="Deep learning: PyTorch, Stable-Baselines3, Godot"></a>
-<a href="https://github.com/BrunoVicente256?tab=repositories"><img src="assets/s_llm.svg" width="418" alt="LLMs: Ollama, Gemini API, ChromaDB, RAG"></a>
-<a href="https://github.com/BrunoVicente256?tab=repositories"><img src="assets/s_apps.svg" width="418" alt="Apps: Streamlit, Flask, Jupyter, Git"></a>
+<a href="https://github.com/BrunoVicente256/Lusoenergia"><img src="assets/a_ml.svg" width="277" alt="Machine learning: forecasting next-day electricity use with scikit-learn"></a>
+<a href="https://github.com/rafaelantunes04/Autonomous-Driving-With-Machine-Learning"><img src="assets/a_dl.svg" width="277" alt="Deep learning: agents that learn to drive on their own, with PyTorch and Stable-Baselines3"></a>
+<a href="https://github.com/BrunoVicente256/Retail-Vision-Intelligence-System"><img src="assets/a_cv.svg" width="277" alt="Computer vision: inspecting store shelves from photos with Gemini and ChromaDB"></a>
+<a href="https://github.com/BrunoVicente256/llm-interrogation-game"><img src="assets/a_llm.svg" width="277" alt="LLMs and RAG: local models that never write the facts, with Qwen3 and Ollama"></a>
+<a href="https://github.com/BrunoVicente256/From-Raw-Detections-to-Real-Intelligence"><img src="assets/a_da.svg" width="277" alt="Data analysis: rebuilding customer paths from sensor data with pandas and networkx"></a>
+<img src="assets/a_xai.svg" width="277" alt="Explainable AI: seeing why a model made its prediction, with SHAP, LIME and Grad-CAM">
 
 <br>
 
@@ -73,7 +64,3 @@ Quite a lot, and it's all in the repositories:
 #### Why don't you let the LLM answer on its own?
 
 In the first version of the game I did, and I couldn't guarantee that the answers matched the case. Now the model only classifies the question, and Python builds the answer from a catalogue I wrote by hand.
-
-#### What are you studying now?
-
-Neural networks and deep learning, natural language processing, interpretability and causality, and audiovisual data processing.
