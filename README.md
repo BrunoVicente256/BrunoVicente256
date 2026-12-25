@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Bruno Vicente. From raw data to working AI. Animation of raw data points turning into a neural network, a convolutional network, a recurrent network, an autoencoder and transformer attention. Python, C++, SQL, Prolog and HTML.">
+<img src="assets/hero.svg" width="100%" alt="Bruno Vicente. From raw data to working AI. Animation of raw data points turning into linear and logistic regression, clusters, a decision tree, a neural network, a convolutional network, a recurrent network, an autoencoder and transformer attention. Python, C++, SQL, Prolog and HTML.">
 
 <a href="https://www.linkedin.com/in/bruno-vicente-b35563362"><img src="assets/b_linkedin.svg" height="34" alt="LinkedIn"></a>
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ldgv7757@gmail.com"><img src="assets/b_gmail.svg" height="34" alt="Email me with Gmail"></a>
@@ -22,6 +22,19 @@ My goal is to grow as a data and AI engineer. If you're working on something sim
 <a href="https://github.com/BrunoVicente256/llm-interrogation-game"><img src="assets/a_llm.svg" width="277" alt="LLMs and RAG: local models that can't make up facts, with Qwen3 and Ollama"></a>
 <a href="https://github.com/BrunoVicente256/From-Raw-Detections-to-Real-Intelligence"><img src="assets/a_da.svg" width="277" alt="Data analysis: rebuilding customer paths from sensor data with pandas and networkx"></a>
 <img src="assets/a_xai.svg" width="277" alt="Explainable AI: seeing why a model made its prediction, with SHAP, LIME and Grad-CAM">
+
+<br>
+
+<img src="assets/t_models.svg" width="283" alt="Models I've studied">
+
+These are real runs, not drawings. The top row takes the same handwritten digits, 0 to 4, from 64 dimensions down to 2. The bottom row groups points shaped like two moons.
+
+<a href="assets/m_pca.svg"><img src="assets/m_pca.svg" width="277" alt="PCA of handwritten digits: keeps the most variance, but some digits overlap"></a>
+<a href="assets/m_tsne.svg"><img src="assets/m_tsne.svg" width="277" alt="t-SNE of the same digits: keeps neighbours together"></a>
+<a href="assets/m_umap.svg"><img src="assets/m_umap.svg" width="277" alt="UMAP of the same digits: builds a neighbour graph and separates them clearly"></a>
+<a href="assets/m_kmeans.svg"><img src="assets/m_kmeans.svg" width="277" alt="K-Means on two moons: cuts the moons in half"></a>
+<a href="assets/m_dbscan.svg"><img src="assets/m_dbscan.svg" width="277" alt="DBSCAN on two moons: finds both moons and marks the noise"></a>
+<a href="assets/m_hier.svg"><img src="assets/m_hier.svg" width="277" alt="Hierarchical clustering dendrogram: merges the closest points first"></a>
 
 <br>
 
