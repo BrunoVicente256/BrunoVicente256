@@ -15,12 +15,12 @@ My goal is to grow as a data and AI engineer.
 
 <img src="assets/t_areas.svg" width="423" alt="What I do">
 
-<img src="assets/a_ml.svg" width="270" alt="Machine learning: forecasting next-day electricity use">
-<img src="assets/a_dl.svg" width="270" alt="Deep learning: agents that learn to drive on their own">
-<img src="assets/a_cv.svg" width="270" alt="Computer vision: inspecting store shelves from photos">
-<img src="assets/a_llm.svg" width="270" alt="LLMs and RAG: local models that can't make up facts">
-<img src="assets/a_da.svg" width="270" alt="Data analysis: from the raw file to the dashboard">
-<img src="assets/a_xai.svg" width="270" alt="Explainable AI: SHAP, LIME and Grad-CAM to open the black box">
+<a href="https://github.com/BrunoVicente256/Lusoenergia"><img src="assets/a_ml.svg" width="277" alt="Machine learning: forecasting next-day electricity use with scikit-learn"></a>
+<a href="https://github.com/rafaelantunes04/Autonomous-Driving-With-Machine-Learning"><img src="assets/a_dl.svg" width="277" alt="Deep learning: agents that learn to drive on their own, with PyTorch and Stable-Baselines3"></a>
+<a href="https://github.com/BrunoVicente256/Retail-Vision-Intelligence-System"><img src="assets/a_cv.svg" width="277" alt="Computer vision: inspecting store shelves from photos with Gemini and ChromaDB"></a>
+<a href="https://github.com/BrunoVicente256/llm-interrogation-game"><img src="assets/a_llm.svg" width="277" alt="LLMs and RAG: local models that can't make up facts, with Qwen3 and Ollama"></a>
+<a href="https://github.com/BrunoVicente256/From-Raw-Detections-to-Real-Intelligence"><img src="assets/a_da.svg" width="277" alt="Data analysis: rebuilding customer paths from sensor data with pandas and networkx"></a>
+<img src="assets/a_xai.svg" width="277" alt="Explainable AI: seeing why a model made its prediction, with SHAP, LIME and Grad-CAM">
 
 <br>
 
@@ -36,20 +36,18 @@ We trained agents on random tracks, then put them on Monaco. The animation uses 
 
 <img src="assets/t_projects.svg" width="348" alt="Projects">
 
-<a href="https://github.com/BrunoVicente256/llm-interrogation-game"><img src="assets/p_game.svg" width="410" alt="LLM Interrogation Game: question three suspects in Portuguese, powered by a local LLM. 0 real information leaks in the final runs."></a>
-<a href="https://github.com/BrunoVicente256/Lusoenergia"><img src="assets/p_luso.svg" width="410" alt="LusoEnergia, team project: 787,680 minutes of household electricity data, with forecasting, alarms and a dashboard."></a>
-<a href="https://github.com/BrunoVicente256/Retail-Vision-Intelligence-System"><img src="assets/p_retail.svg" width="410" alt="Retail Vision: shelf inspection with a multimodal model and RAG. Issue detection went from 17.5% to 40% by changing the prompt."></a>
-<a href="https://github.com/BrunoVicente256/From-Raw-Detections-to-Real-Intelligence"><img src="assets/p_raw.svg" width="410" alt="From Raw Detections: customer journeys rebuilt from 250,015 sensor events."></a>
+<a href="https://github.com/BrunoVicente256/llm-interrogation-game"><img src="assets/p_game.svg" width="418" alt="LLM Interrogation Game: question three suspects in Portuguese, powered by a local LLM. 0 real information leaks in the final runs."></a>
+<a href="https://github.com/BrunoVicente256/Lusoenergia"><img src="assets/p_luso.svg" width="418" alt="LusoEnergia, team project: 787,680 minutes of household electricity data, with forecasting, alarms and a dashboard."></a>
+<a href="https://github.com/BrunoVicente256/Retail-Vision-Intelligence-System"><img src="assets/p_retail.svg" width="418" alt="Retail Vision: shelf inspection with a multimodal model and RAG. Issue detection went from 17.5% to 40% by changing the prompt."></a>
+<a href="https://github.com/BrunoVicente256/From-Raw-Detections-to-Real-Intelligence"><img src="assets/p_raw.svg" width="418" alt="From Raw Detections: customer journeys rebuilt from 250,015 sensor events."></a>
 
 <br>
 
 <img src="assets/t_question.svg" width="442" alt="Question me">
 
-In my game, suspects can only answer with facts. The same rule applies here. Pick a question.
+In my game, suspects can only answer with facts. The same rule applies here.
 
-<details>
-<summary><b>What went wrong?</b></summary>
-<br>
+#### What went wrong?
 
 Quite a lot, and it's all in the READMEs:
 
@@ -57,39 +55,26 @@ Quite a lot, and it's all in the READMEs:
 - In the game, Qwen3 gets 98.8% on the question set I used to tune it, but only 52.8% on the one I wrote after the code was done. The second number is the honest one.
 - The best Retail Vision prompt still misses 60% of the issues.
 
-</details>
-
-<details>
-<summary><b>Why don't you let the LLM answer on its own?</b></summary>
-<br>
+#### Why don't you let the LLM answer on its own?
 
 In the first version of the game I did, and I couldn't guarantee that the answers matched the case. Now the model only classifies the question, and Python builds the answer from a catalogue I wrote by hand.
 
-</details>
-
-<details>
-<summary><b>What tools do you work with?</b></summary>
-<br>
+#### What tools do you work with?
 
 - **Data:** pandas, NumPy, scikit-learn, statsmodels, Matplotlib, Plotly
 - **Deep learning:** PyTorch, Stable-Baselines3
 - **LLMs:** Ollama, Gemini API, ChromaDB, RAG
 - **Apps:** Streamlit, Flask, Jupyter, Git
 
-</details>
-
-<details>
-<summary><b>What are you studying now?</b></summary>
-<br>
+#### What are you studying now?
 
 Neural networks and deep learning, natural language processing, interpretability and causality, and audiovisual data processing.
 
-</details>
-
-<details>
-<summary><b>Where are you heading?</b></summary>
 <br>
 
-I want to grow as a data and AI engineer. If you're working on something similar, [send me a message](https://www.linkedin.com/in/bruno-vicente-b35563362).
+<img src="assets/t_contact.svg" width="412" alt="Contact me">
 
-</details>
+Working on something similar, or think I could help? Let's talk.
+
+<a href="https://www.linkedin.com/in/bruno-vicente-b35563362"><img src="assets/c_linkedin.svg" width="418" alt="LinkedIn: send me a message"></a>
+<a href="mailto:ldgv7757@gmail.com"><img src="assets/c_email.svg" width="418" alt="Email: ldgv7757@gmail.com"></a>
