@@ -25,19 +25,6 @@ My goal is to grow as a data and AI engineer. If you're working on something sim
 
 <br>
 
-<img src="assets/t_models.svg" width="283" alt="Models I've studied">
-
-These are real runs, not drawings. The top row takes the same handwritten digits, 0 to 4, from 64 dimensions down to 2. The bottom row groups points shaped like two moons.
-
-<a href="assets/m_pca.svg"><img src="assets/m_pca.svg" width="277" alt="PCA of handwritten digits: keeps the most variance, but some digits overlap"></a>
-<a href="assets/m_tsne.svg"><img src="assets/m_tsne.svg" width="277" alt="t-SNE of the same digits: keeps neighbours together"></a>
-<a href="assets/m_umap.svg"><img src="assets/m_umap.svg" width="277" alt="UMAP of the same digits: builds a neighbour graph and separates them clearly"></a>
-<a href="assets/m_kmeans.svg"><img src="assets/m_kmeans.svg" width="277" alt="K-Means on two moons: cuts the moons in half"></a>
-<a href="assets/m_dbscan.svg"><img src="assets/m_dbscan.svg" width="277" alt="DBSCAN on two moons: finds both moons and marks the noise"></a>
-<a href="assets/m_hier.svg"><img src="assets/m_hier.svg" width="277" alt="Hierarchical clustering dendrogram: merges the closest points first"></a>
-
-<br>
-
 <img src="assets/t_race.svg" width="240" alt="Featured project">
 
 <a href="https://github.com/rafaelantunes04/Autonomous-Driving-With-Machine-Learning"><img src="assets/race.svg" width="100%" alt="Animated race in Monaco using real results: the fine-tuned SAC laps in 106.7 seconds and SAC in 123.3. PPO-LSTM crashes at 40% of the lap and PPO at 37%."></a>
