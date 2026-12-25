@@ -1,7 +1,8 @@
 <img src="assets/hero.svg" width="100%" alt="Bruno Vicente. From raw data to working AI. Python, C++, SQL, Prolog and HTML.">
 
 <a href="https://www.linkedin.com/in/bruno-vicente-b35563362"><img src="assets/b_linkedin.svg" height="34" alt="LinkedIn"></a>
-<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ldgv7757@gmail.com"><img src="assets/b_email.svg" height="34" alt="Email"></a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ldgv7757@gmail.com"><img src="assets/b_gmail.svg" height="34" alt="Email me with Gmail"></a>
+<a href="https://outlook.live.com/mail/0/deeplink/compose?to=ldgv7757@gmail.com"><img src="assets/b_outlook.svg" height="34" alt="Email me with Outlook or Hotmail"></a>
 
 <br>
 
@@ -9,7 +10,7 @@
 
 I'm a third-year **Artificial Intelligence and Data Science** student at **Universidade da Beira Interior**, in Portugal. I like understanding how each part of a system connects to the others, from raw data to the final result, and I check what I build with metrics instead of intuition.
 
-My goal is to grow as a data and AI engineer.
+My goal is to grow as a data and AI engineer. If you're working on something similar, write to me at **ldgv7757@gmail.com**.
 
 <br>
 
@@ -69,15 +70,3 @@ In the first version of the game I did, and I couldn't guarantee that the answer
 #### What are you studying now?
 
 Neural networks and deep learning, natural language processing, interpretability and causality, and audiovisual data processing.
-
-<br>
-
-<img src="assets/t_contact.svg" width="163" alt="Contact me">
-
-Working on something similar, or think I could help? Let's talk.
-
-<a href="https://www.linkedin.com/in/bruno-vicente-b35563362"><img src="assets/c_linkedin.svg" width="277" alt="LinkedIn: send me a message"></a>
-<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ldgv7757@gmail.com"><img src="assets/c_gmail.svg" width="277" alt="Write me an email with Gmail"></a>
-<a href="https://outlook.live.com/mail/0/deeplink/compose?to=ldgv7757@gmail.com"><img src="assets/c_outlook.svg" width="277" alt="Write me an email with Outlook or Hotmail"></a>
-
-Using another email app? My address is **ldgv7757@gmail.com**.
